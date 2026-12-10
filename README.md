@@ -43,20 +43,20 @@ I enjoy transforming complex requirements into maintainable, high-performance so
 
 ### Frontend & Mobile
 
-<p>
+<p align="center">
   <img src="https://skillicons.dev/icons?i=react,nextjs,ts,js,html,css,tailwind,materialui,kotlin,androidstudio&perline=10" />
 </p>
 
 ### Backend & Database
 
-<p>
-  <img src="https://skillicons.dev/icons?i=nodejs,nestjs,dotnet,cs,python,mongodb,postgres,redis&perline=10" />
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=nodejs,nestjs,dotnet,cs,python,mongodb&perline=10" />
 </p>
 
-### Tools & Infrastructure
+### Tools & Development
 
-<p>
-  <img src="https://skillicons.dev/icons?i=git,github,docker,aws,vercel,linux,figma,vscode&perline=10" />
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=git,github,docker,linux,figma,vscode&perline=10" />
 </p>
 
 ---
@@ -91,18 +91,12 @@ I enjoy transforming complex requirements into maintainable, high-performance so
 ## 📊 GitHub Analytics
 
 <p align="center">
-  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=Cai0ba&show_icons=true&hide_border=true&theme=transparent&title_color=60A5FA&icon_color=60A5FA&text_color=9CA3AF&rank_icon=github" />
-  <img width="49%" src="https://github-readme-streak-stats.herokuapp.com/?user=Cai0ba&hide_border=true&theme=transparent&ring=60A5FA&fire=60A5FA&currStreakLabel=60A5FA" />
+  <img width="49%" src="https://github-stats-extended.vercel.app/api?username=Cai0ba&show_icons=true&hide_border=true&theme=transparent&title_color=60A5FA&icon_color=60A5FA&text_color=9CA3AF&rank_icon=github" />
+  <img width="49%" src="https://streak-stats.demolab.com/?user=Cai0ba&hide_border=true&theme=transparent&ring=60A5FA&fire=60A5FA&currStreakLabel=60A5FA" />
 </p>
 
 <p align="center">
-  <img width="55%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Cai0ba&layout=compact&hide_border=true&theme=transparent&title_color=60A5FA&text_color=9CA3AF&langs_count=8" />
-</p>
-
-### 📈 Contribution Activity
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Cai0ba&bg_color=00000000&color=60A5FA&line=3B82F6&point=93C5FD&area=true&hide_border=true" width="100%" />
+  <img width="55%" src="https://github-stats-extended.vercel.app/api/top-langs/?username=Cai0ba&layout=compact&hide_border=true&theme=transparent&title_color=60A5FA&text_color=9CA3AF&langs_count=8" />
 </p>
 
 ---
@@ -114,6 +108,16 @@ I enjoy transforming complex requirements into maintainable, high-performance so
 </p>
 
 ---
+
+<h3 align="center">
+  Let's build something great together.
+</h3>
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/caio-henrique-silva-9279971b0/">
+    <img src="https://img.shields.io/badge/Let's%20Connect-LinkedIn-2563EB?style=for-the-badge&logo=linkedin&logoColor=white" />
+  </a>
+</p>
 
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:2563eb,50:312e81,100:09090b&height=100&section=footer" width="100%" />
